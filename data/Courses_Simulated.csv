@@ -1,0 +1,121 @@
+CourseID,CourseName,CourseCategory,CourseLevel,CourseRating
+C001,Full Stack Development 001,Web Development,Advanced,4.22
+C002,Deep Learning Concepts 002,AI & ML,Beginner,3.2
+C003,Data Visualization 003,Data Science,Advanced,3.01
+C004,Deep Learning Concepts 004,AI & ML,Advanced,3.74
+C005,Full Stack Development 005,Web Development,Intermediate,4.36
+C006,Introduction to AI 006,AI & ML,Beginner,3.69
+C007,Data Visualization 007,Data Science,Beginner,3.26
+C008,Java Foundations 008,Programming,Advanced,3.97
+C009,SQL Fundamentals 009,Database,Beginner,4.57
+C010,Python Basics 010,Programming,Advanced,4.84
+C011,Data Analysis with Python 011,Data Science,Beginner,3.8
+C012,Full Stack Development 012,Web Development,Beginner,3.03
+C013,Statistics for Data Science 013,Data Science,Intermediate,3.41
+C014,Deep Learning Concepts 014,AI & ML,Beginner,3.91
+C015,Statistics for Data Science 015,Data Science,Advanced,3.79
+C016,SQL Fundamentals 016,Database,Intermediate,4.21
+C017,Introduction to AI 017,AI & ML,Intermediate,3.65
+C018,Advanced Python 018,Programming,Beginner,3.42
+C019,JavaScript Essentials 019,Web Development,Intermediate,3.57
+C020,Introduction to AI 020,AI & ML,Advanced,3.8
+C021,Advanced Python 021,Programming,Beginner,3.72
+C022,HTML and CSS 022,Web Development,Beginner,4.02
+C023,Statistics for Data Science 023,Data Science,Beginner,3.36
+C024,Machine Learning Basics 024,AI & ML,Beginner,3.36
+C025,Data Visualization 025,Data Science,Intermediate,4.36
+C026,Data Visualization 026,Data Science,Beginner,3.35
+C027,SQL Fundamentals 027,Database,Beginner,3.74
+C028,SQL Fundamentals 028,Database,Beginner,4.02
+C029,Data Visualization 029,Data Science,Beginner,3.76
+C030,Introduction to AI 030,AI & ML,Intermediate,3.74
+C031,Introduction to AI 031,AI & ML,Beginner,3.88
+C032,Machine Learning Basics 032,AI & ML,Beginner,3.62
+C033,JavaScript Essentials 033,Web Development,Intermediate,3.31
+C034,Deep Learning Concepts 034,AI & ML,Advanced,3.9
+C035,Advanced SQL 035,Database,Advanced,3.87
+C036,Introduction to AI 036,AI & ML,Beginner,3.32
+C037,HTML and CSS 037,Web Development,Beginner,4.28
+C038,Advanced SQL 038,Database,Advanced,4.07
+C039,C Programming 039,Programming,Advanced,4.27
+C040,Advanced Python 040,Programming,Beginner,3.86
+C041,SQL Fundamentals 041,Database,Advanced,3.74
+C042,Python Basics 042,Programming,Advanced,2.93
+C043,Statistics for Data Science 043,Data Science,Beginner,4.44
+C044,Java Foundations 044,Programming,Advanced,4.52
+C045,Deep Learning Concepts 045,AI & ML,Beginner,3.65
+C046,Statistics for Data Science 046,Data Science,Advanced,4.13
+C047,Python Basics 047,Programming,Advanced,4.37
+C048,Deep Learning Concepts 048,AI & ML,Advanced,2.95
+C049,Database Design 049,Database,Advanced,3.59
+C050,Full Stack Development 050,Web Development,Beginner,3.84
+C051,JavaScript Essentials 051,Web Development,Beginner,3.96
+C052,Deep Learning Concepts 052,AI & ML,Beginner,4.11
+C053,JavaScript Essentials 053,Web Development,Intermediate,4.28
+C054,Advanced Python 054,Programming,Beginner,2.84
+C055,SQL Fundamentals 055,Database,Advanced,3.46
+C056,Java Foundations 056,Programming,Advanced,3.57
+C057,SQL Fundamentals 057,Database,Intermediate,3.5
+C058,HTML and CSS 058,Web Development,Beginner,4.17
+C059,HTML and CSS 059,Web Development,Intermediate,3.83
+C060,Deep Learning Concepts 060,AI & ML,Advanced,3.51
+C061,Full Stack Development 061,Web Development,Advanced,4.26
+C062,Advanced SQL 062,Database,Beginner,3.93
+C063,Advanced SQL 063,Database,Intermediate,3.69
+C064,C Programming 064,Programming,Beginner,3.62
+C065,Java Foundations 065,Programming,Beginner,4.13
+C066,Full Stack Development 066,Web Development,Intermediate,3.57
+C067,Data Visualization 067,Data Science,Advanced,3.87
+C068,Statistics for Data Science 068,Data Science,Advanced,3.9
+C069,JavaScript Essentials 069,Web Development,Advanced,4.37
+C070,HTML and CSS 070,Web Development,Beginner,3.61
+C071,Introduction to AI 071,AI & ML,Intermediate,3.16
+C072,Java Foundations 072,Programming,Intermediate,3.48
+C073,Full Stack Development 073,Web Development,Beginner,4.26
+C074,Deep Learning Concepts 074,AI & ML,Advanced,3.45
+C075,Introduction to AI 075,AI & ML,Advanced,3.17
+C076,Java Foundations 076,Programming,Beginner,3.28
+C077,Database Design 077,Database,Beginner,3.65
+C078,SQL Fundamentals 078,Database,Advanced,3.47
+C079,Introduction to AI 079,AI & ML,Beginner,3.21
+C080,HTML and CSS 080,Web Development,Intermediate,3.15
+C081,Full Stack Development 081,Web Development,Beginner,3.39
+C082,Data Analysis with Python 082,Data Science,Advanced,3.54
+C083,JavaScript Essentials 083,Web Development,Advanced,4.86
+C084,SQL Fundamentals 084,Database,Advanced,3.28
+C085,Data Analysis with Python 085,Data Science,Beginner,4.17
+C086,Introduction to AI 086,AI & ML,Beginner,4.64
+C087,Full Stack Development 087,Web Development,Intermediate,3.66
+C088,Data Analysis with Python 088,Data Science,Intermediate,4.02
+C089,Python Basics 089,Programming,Intermediate,3.91
+C090,Introduction to AI 090,AI & ML,Beginner,3.83
+C091,Machine Learning Basics 091,AI & ML,Intermediate,4.06
+C092,Data Analysis with Python 092,Data Science,Beginner,3.73
+C093,Data Visualization 093,Data Science,Intermediate,3.66
+C094,JavaScript Essentials 094,Web Development,Beginner,4.04
+C095,Full Stack Development 095,Web Development,Advanced,4.05
+C096,Deep Learning Concepts 096,AI & ML,Advanced,4.02
+C097,HTML and CSS 097,Web Development,Beginner,3.73
+C098,Full Stack Development 098,Web Development,Beginner,3.74
+C099,HTML and CSS 099,Web Development,Beginner,3.81
+C100,Database Design 100,Database,Intermediate,4.46
+C101,Full Stack Development 101,Web Development,Intermediate,3.8
+C102,Database Design 102,Database,Beginner,3.59
+C103,Database Design 103,Database,Beginner,3.8
+C104,Advanced Python 104,Programming,Advanced,3.67
+C105,Java Foundations 105,Programming,Advanced,3.91
+C106,HTML and CSS 106,Web Development,Intermediate,3.61
+C107,JavaScript Essentials 107,Web Development,Advanced,4.22
+C108,C Programming 108,Programming,Advanced,3.98
+C109,Advanced SQL 109,Database,Intermediate,3.53
+C110,Machine Learning Basics 110,AI & ML,Intermediate,4.0
+C111,HTML and CSS 111,Web Development,Advanced,3.72
+C112,Statistics for Data Science 112,Data Science,Intermediate,3.62
+C113,Deep Learning Concepts 113,AI & ML,Advanced,3.5
+C114,Statistics for Data Science 114,Data Science,Advanced,4.36
+C115,Full Stack Development 115,Web Development,Intermediate,3.36
+C116,C Programming 116,Programming,Intermediate,4.11
+C117,Statistics for Data Science 117,Data Science,Intermediate,3.79
+C118,Database Design 118,Database,Advanced,3.44
+C119,Machine Learning Basics 119,AI & ML,Intermediate,4.48
+C120,Data Visualization 120,Data Science,Advanced,3.08

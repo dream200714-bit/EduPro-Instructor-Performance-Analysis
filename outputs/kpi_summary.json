@@ -1,0 +1,12 @@
+{
+  "project_title": "EduPro Studio \u2014 Creative Instructor & Course Intelligence",
+  "users_rows": 3000,
+  "teachers_rows": 50,
+  "courses_rows": 120,
+  "transactions_rows": 4372,
+  "avg_teacher_rating": 3.66,
+  "avg_course_rating": 3.784,
+  "exp_rating_corr": 0.519,
+  "top_category": "Web Development",
+  "top_instructor": "Ishaan Sharma"
+}
